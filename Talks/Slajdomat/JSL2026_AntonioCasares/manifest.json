@@ -1,0 +1,510 @@
+{
+  "version": 3.1,
+  "presentation": "JSL2026-AntonioCasares",
+  "slideDict": {
+    "new_slide": "main",
+    "Qui_je_suis": "Qui_je_suis",
+    "Recherche": "Recherche",
+    "Jeux": "Echecs",
+    "Positionalite": "Positionalite",
+    "modele_jeux": "modele_jeux",
+    "3_themes": "3_themes",
+    "logique": "logique",
+    "logique___jeux": "logique___jeux"
+  },
+  "tree": {
+    "type": "child",
+    "name": "main",
+    "id": "new_slide",
+    "enabled": "enabled",
+    "merged": false,
+    "children": [
+      {
+        "type": "child",
+        "name": "Qui je suis",
+        "id": "Qui_je_suis",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_389",
+            "enabled": "enabled",
+            "name": "Mon parcours",
+            "merged": false,
+            "keywords": [
+              "Mon parcours"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_24",
+            "enabled": "enabled",
+            "name": "2019",
+            "merged": true,
+            "keywords": [
+              "2019",
+              "2020",
+              "2021",
+              "2022",
+              "2023",
+              "2024",
+              "2025",
+              "2026",
+              "2027"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_3892",
+            "enabled": "enabled",
+            "name": "Licence mathématiques Valladolid",
+            "merged": false,
+            "keywords": [
+              "Licence mathématiques Valladolid",
+              "Maths"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Group_3893",
+            "enabled": "enabled",
+            "name": "LMFI PAris",
+            "merged": false,
+            "keywords": [
+              "Master LMFI, Paris",
+              "Logique",
+              "LMFI PAris"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Group_3894",
+            "enabled": "enabled",
+            "name": "(avec T. Colcombet, N. Fijalkow, I. Walukiewicz)",
+            "merged": false,
+            "keywords": [
+              "Thèse, Bordeaux",
+              "(avec T. Colcombet, N. Fijalkow, I. Walukiewicz)",
+              "Informatique théorique",
+              "Automates",
+              "Jeux sur des graphes",
+              "Logique"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Group_3895",
+            "enabled": "enabled",
+            "name": "(avec M. Bojańczyk)",
+            "merged": false,
+            "keywords": [
+              "PostDoc Varsovie",
+              "(avec M. Bojańczyk)"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "Group_3896",
+            "enabled": "enabled",
+            "name": "PostDoc Kaiserslautern",
+            "merged": false,
+            "keywords": [
+              "PostDoc Kaiserslautern",
+              "(avec A. Lin)"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Group_29",
+            "enabled": "enabled",
+            "name": "LIS",
+            "merged": false,
+            "keywords": [
+              "MCF, LIS Marseille",
+              "LIS"
+            ],
+            "eventId": "8"
+          }
+        ],
+        "keywords": [
+          "Qui suis-je ?",
+          "Qui je suis"
+        ],
+        "eventId": "1",
+        "originalParams": {
+          "Group_389": {
+            "opacity": 1
+          },
+          "Group_24": {
+            "opacity": 1
+          },
+          "Group_3892": {
+            "opacity": 1
+          },
+          "Group_3893": {
+            "opacity": 1
+          },
+          "Group_3894": {
+            "opacity": 1
+          },
+          "Group_3895": {
+            "opacity": 1
+          },
+          "Group_3896": {
+            "opacity": 1
+          },
+          "Group_29": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Recherche",
+        "id": "Recherche",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Je_montre_de_th_or_mes___",
+            "enabled": "enabled",
+            "name": "Je montre des théorèmes...",
+            "merged": false,
+            "keywords": [
+              "Je montre des théorèmes..."
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "____sur_des_jeux",
+            "enabled": "enabled",
+            "name": "... sur des jeux!",
+            "merged": false,
+            "keywords": [
+              "... sur des jeux!"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "child",
+            "name": "Echecs",
+            "id": "Jeux",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "games_",
+                "enabled": "enabled",
+                "name": "games!",
+                "merged": false,
+                "keywords": [
+                  "games!"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Je_n_ai_pas_dit_comment_on_est_arriv____cette_position",
+                "enabled": "enabled",
+                "name": "Je n’ai pas dit comment on est arrivé à cette position",
+                "merged": false,
+                "keywords": [
+                  "Je n’ai pas dit comment on est arrivé à cette position"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Le_coup_optimal_ne_d_pend_pas_du_pass_",
+                "enabled": "enabled",
+                "name": "Le coup optimal ne dépend pas du passé",
+                "merged": false,
+                "keywords": [
+                  "Le coup optimal ne dépend pas du passé"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "Ackermann_function",
+                "enabled": "enabled",
+                "name": "Ackermann function",
+                "merged": false,
+                "keywords": [
+                  "Ackermann function"
+                ],
+                "eventId": "4"
+              }
+            ],
+            "keywords": [
+              "Aux blancs de jouer Comment forcer mat ?",
+              "Echecs"
+            ],
+            "eventId": "1",
+            "originalParams": {
+              "games_": {
+                "opacity": 1
+              },
+              "Je_n_ai_pas_dit_comment_on_est_arriv____cette_position": {
+                "opacity": 1
+              },
+              "Le_coup_optimal_ne_d_pend_pas_du_pass_": {
+                "opacity": 1
+              },
+              "Ackermann_function": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "Positionalite",
+            "id": "Positionalite",
+            "enabled": "enabled",
+            "merged": true,
+            "children": [
+              {
+                "type": "show",
+                "id": "Group_311",
+                "enabled": "enabled",
+                "name": "Caractériser les langages pour lesquels des stratégies simples suffissent",
+                "merged": false,
+                "keywords": [
+                  "Quels jeux admettent des stratégies simples ?",
+                  "Caractériser les langages pour lesquels des stratégies simples suffissent"
+                ],
+                "eventId": "1"
+              }
+            ],
+            "keywords": [
+              "Quels jeux sont positionnels ?",
+              "Positionalite"
+            ],
+            "eventId": "2",
+            "originalParams": {
+              "Group_311": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "modele jeux",
+            "id": "modele_jeux",
+            "enabled": "enabled",
+            "merged": true,
+            "children": [
+              {
+                "type": "show",
+                "id": "Group_23",
+                "enabled": "enabled",
+                "name": "Players move a token in turn, producing",
+                "merged": false,
+                "keywords": [
+                  "Deux joueurs déplacent un jeton pour une durée infinie",
+                  "Players move a token in turn, producing"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Group_24",
+                "enabled": "enabled",
+                "name": "Winning condition:",
+                "merged": false,
+                "keywords": [
+                  "Condition de gain :",
+                  "Sous-ensemble de chemins infinis W",
+                  "Winning condition:"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Group_25",
+                "enabled": "enabled",
+                "name": "Eve wins if",
+                "merged": false,
+                "keywords": [
+                  "Eve gagne si le chemin produit est dans W",
+                  "Eve wins if"
+                ],
+                "eventId": "3"
+              }
+            ],
+            "keywords": [
+              "Games on graphs",
+              "Text 7",
+              "Text 10",
+              "Text 11",
+              "Eve",
+              "Adam",
+              "modele jeux"
+            ],
+            "eventId": "3",
+            "originalParams": {
+              "Group_23": {
+                "opacity": 1
+              },
+              "Group_24": {
+                "opacity": 1
+              },
+              "Group_25": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "show",
+            "id": "Group_388",
+            "enabled": "enabled",
+            "name": "Mais... pour quoi faire ?",
+            "merged": false,
+            "keywords": [
+              "Mais... pour quoi faire ?"
+            ],
+            "eventId": "6"
+          }
+        ],
+        "keywords": [
+          "Qu’est-ce que je fais ?",
+          "Recherche"
+        ],
+        "eventId": "2",
+        "originalParams": {
+          "Je_montre_de_th_or_mes___": {
+            "opacity": 1
+          },
+          "____sur_des_jeux": {
+            "opacity": 1
+          },
+          "Group_388": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "3 themes",
+        "id": "3_themes",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "child",
+            "name": "logique",
+            "id": "logique",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Group_388",
+                "enabled": "enabled",
+                "name": "Obtener un algoritmo para:",
+                "merged": false,
+                "keywords": [
+                  "Obtener un algoritmo para:",
+                  "Output :",
+                  "Input :",
+                  "true, si vraie,",
+                  "false, si faux.",
+                  "Une formule logique"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Group_3882",
+                "enabled": "enabled",
+                "name": "Spécification d’un programme informatique",
+                "merged": false,
+                "keywords": [
+                  "Énoncé mathématique",
+                  "Spécification d’un programme informatique"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "Group_3883",
+                "enabled": "enabled",
+                "name": "La lógica de primer orden sobre (ℕ, +, ×) es indecidible.",
+                "merged": false,
+                "keywords": [
+                  "Différents types de logique",
+                  "La lógica de primer orden sobre (ℕ, +, ×) es indecidible.",
+                  "La lógica de premier orden sobre (ℕ, +) es decidible.",
+                  "FO(ℝ, +, ×) , LTL...",
+                  "Certaines décidables, d’autres non..."
+                ],
+                "eventId": "3"
+              }
+            ],
+            "keywords": [
+              "Games on graphs",
+              "logique"
+            ],
+            "eventId": "1",
+            "originalParams": {
+              "Group_388": {
+                "opacity": 1
+              },
+              "Group_3882": {
+                "opacity": 1
+              },
+              "Group_3883": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "logique - jeux",
+            "id": "logique___jeux",
+            "enabled": "enabled",
+            "merged": true,
+            "children": [],
+            "keywords": [
+              "Games on graphs",
+              "Résultat sur la compléxité des stratégies dans des jeux",
+              "Résultat de décidabilité pour une logique",
+              "logique - jeux"
+            ],
+            "eventId": "2",
+            "originalParams": {}
+          }
+        ],
+        "keywords": [
+          "Automates",
+          "Jeux",
+          "Logique",
+          "Thématiques de recherche",
+          "3 themes"
+        ],
+        "eventId": "3",
+        "originalParams": {}
+      }
+    ],
+    "keywords": [
+      "Antonio Casares Santos",
+      "MCF, Pôle Calcul, Équipe MOVE",
+      "main"
+    ],
+    "eventId": "root",
+    "originalParams": {}
+  },
+  "treeTimeLine": [],
+  "chronicleTimeLine": []
+}

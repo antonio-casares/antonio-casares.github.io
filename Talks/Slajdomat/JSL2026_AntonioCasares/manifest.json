@@ -475,7 +475,20 @@
             "id": "logique___jeux",
             "enabled": "enabled",
             "merged": true,
-            "children": [],
+            "children": [
+              {
+                "type": "show",
+                "id": "Group_388",
+                "enabled": "enabled",
+                "name": "Logique Monadique du Second Ordre (MSO)",
+                "merged": false,
+                "keywords": [
+                  "En particulier, dans le cas de la",
+                  "Logique Monadique du Second Ordre (MSO)"
+                ],
+                "eventId": "1"
+              }
+            ],
             "keywords": [
               "Games on graphs",
               "Résultat sur la compléxité des stratégies dans des jeux",
@@ -483,7 +496,22 @@
               "logique - jeux"
             ],
             "eventId": "2",
-            "originalParams": {}
+            "originalParams": {
+              "Group_388": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "show",
+            "id": "Logique_MSO",
+            "enabled": "enabled",
+            "name": "Logique MSO",
+            "merged": false,
+            "keywords": [
+              "Logique MSO"
+            ],
+            "eventId": "3"
           }
         ],
         "keywords": [
@@ -494,12 +522,18 @@
           "3 themes"
         ],
         "eventId": "3",
-        "originalParams": {}
+        "originalParams": {
+          "Logique_MSO": {
+            "opacity": 1
+          }
+        }
       }
     ],
     "keywords": [
       "Antonio Casares Santos",
-      "MCF, Pôle Calcul, Équipe MOVE",
+      "MCF AMU Pôle Calcul, Équipe MOVE",
+      "Site : Luminy",
+      "JSL 2026",
       "main"
     ],
     "eventId": "root",

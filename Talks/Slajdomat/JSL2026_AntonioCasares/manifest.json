@@ -10,7 +10,8 @@
     "modele_jeux": "modele_jeux",
     "3_themes": "3_themes",
     "logique": "logique",
-    "logique___jeux": "logique___jeux"
+    "logique___jeux": "logique___jeux",
+    "Interet_logique": "Interet_logique"
   },
   "tree": {
     "type": "child",
@@ -524,6 +525,141 @@
         "eventId": "3",
         "originalParams": {
           "Logique_MSO": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "Interet logique",
+        "id": "Interet_logique",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Vector_203",
+            "enabled": "enabled",
+            "name": "Vector 203",
+            "merged": false,
+            "keywords": [
+              "Vector 203"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Group_388",
+            "enabled": "enabled",
+            "name": "Algorithme pour montrer des théorèmes",
+            "merged": true,
+            "keywords": [
+              "Algorithme pour montrer des théorèmes"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Vector_204",
+            "enabled": "enabled",
+            "name": "Vector 204",
+            "merged": false,
+            "keywords": [
+              "Vector 204"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Vector_205",
+            "enabled": "enabled",
+            "name": "Vector 205",
+            "merged": true,
+            "keywords": [
+              "Vector 205"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "hide",
+            "id": "Group_388",
+            "enabled": "enabled",
+            "name": "Algorithme pour montrer des théorèmes",
+            "merged": false,
+            "keywords": [
+              "Algorithme pour montrer des théorèmes"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "hide",
+            "id": "Vector_204",
+            "enabled": "enabled",
+            "name": "Vector 204",
+            "merged": true,
+            "keywords": [
+              "Vector 204"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "hide",
+            "id": "Vector_205",
+            "enabled": "enabled",
+            "name": "Vector 205",
+            "merged": true,
+            "keywords": [
+              "Vector 205"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Group_311",
+            "enabled": "enabled",
+            "name": "Comprehension",
+            "merged": true,
+            "keywords": [
+              "Compréhension de la logique",
+              "Comprehension"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "emoji_angel_1",
+            "enabled": "enabled",
+            "name": "emoji-angel 1",
+            "merged": true,
+            "keywords": [
+              "emoji-angel 1"
+            ],
+            "eventId": "9"
+          }
+        ],
+        "keywords": [
+          "Résultat de décidabilité pour une logique",
+          "Games on graphs",
+          "Interet logique"
+        ],
+        "eventId": "4",
+        "originalParams": {
+          "Vector_203": {
+            "opacity": 1
+          },
+          "Group_388": {
+            "opacity": 1
+          },
+          "Vector_204": {
+            "opacity": 1
+          },
+          "Vector_205": {
+            "opacity": 1
+          },
+          "Group_311": {
+            "opacity": 1
+          },
+          "emoji_angel_1": {
             "opacity": 1
           }
         }
